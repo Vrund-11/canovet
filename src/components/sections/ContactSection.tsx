@@ -1,59 +1,7 @@
-"use client";
-
-import { useState } from "react";
-import { submitContactForm } from "@/actions/contact-action";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { toast } from "sonner";
-import { Mail, Phone, MapPin, Send, CheckCircle } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
+import ContactForm from "@/components/forms/ContactForm";
 
 const ContactSection = () => {
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
-
-  const handleSubmit = async (formData: FormData) => {
-    setIsSubmitting(true);
-    
-    const result = await submitContactForm(formData);
-
-    if (result.success) {
-      toast.success(result.message);
-      setIsSubmitted(true);
-    } else {
-      toast.error(result.error);
-    }
-    
-    setIsSubmitting(false);
-  };
-
-  if (isSubmitted) {
-    return (
-      <section id="contact" className="py-20 md:py-28 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-2xl mx-auto text-center">
-            <div className="w-20 h-20 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-6">
-              <CheckCircle className="w-10 h-10 text-green-600" />
-            </div>
-            <h2 className="font-heading text-3xl md:text-4xl font-bold text-brand-dark mb-4">
-              Message Sent!
-            </h2>
-            <p className="text-lg text-gray-600 mb-8">
-              Thank you for reaching out to Canovet. We have received your message and will get back to you shortly.
-            </p>
-            <Button
-              variant="outline"
-              className="rounded-full border-brand-orange text-brand-orange hover:bg-brand-orange hover:text-white"
-              onClick={() => setIsSubmitted(false)}
-            >
-              Send Another Message
-            </Button>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
   return (
     <section id="contact" className="py-20 md:py-28 bg-white">
       <div className="container mx-auto px-4">
@@ -123,39 +71,8 @@ const ContactSection = () => {
           </div>
           
           {/* Contact Form */}
-          <div className="lg:col-span-2 bg-white rounded-3xl p-8 shadow-xl border border-gray-100">
-            <h3 className="font-heading text-2xl font-bold text-brand-dark mb-6">Send us a Message</h3>
-            
-            <form id="contact-form" action={handleSubmit} className="space-y-6">
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label htmlFor="name" className="text-sm font-medium text-gray-700">Your Name</label>
-                  <Input id="name" name="name" placeholder="John Doe" required className="rounded-xl h-12 border-gray-200 focus:border-brand-blue focus:ring-brand-blue" />
-                </div>
-                <div className="space-y-2">
-                  <label htmlFor="phone" className="text-sm font-medium text-gray-700">Phone Number</label>
-                  <Input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required className="rounded-xl h-12 border-gray-200 focus:border-brand-blue focus:ring-brand-blue" />
-                </div>
-              </div>
-              
-              <div className="space-y-2">
-                <label htmlFor="subject" className="text-sm font-medium text-gray-700">Subject</label>
-                <Input id="subject" name="subject" placeholder="How can we help?" required className="rounded-xl h-12 border-gray-200 focus:border-brand-blue focus:ring-brand-blue" />
-              </div>
-              
-              <div className="space-y-2">
-                <label htmlFor="message" className="text-sm font-medium text-gray-700">Message</label>
-                <Textarea id="message" name="message" placeholder="Tell us more about your inquiry..." required className="min-h-[150px] rounded-xl resize-none border-gray-200 focus:border-brand-blue focus:ring-brand-blue" />
-              </div>
-              
-              <Button type="submit" disabled={isSubmitting} className="w-full md:w-auto rounded-xl px-8 h-12 bg-brand-blue hover:bg-brand-blue/90 text-white font-semibold shadow-lg shadow-brand-blue/20">
-                {isSubmitting ? "Sending..." : (
-                  <>
-                    Send Message <Send className="w-4 h-4 ml-2" />
-                  </>
-                )}
-              </Button>
-            </form>
+          <div className="lg:col-span-2">
+            <ContactForm />
           </div>
         </div>
       </div>

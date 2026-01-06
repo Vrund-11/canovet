@@ -27,22 +27,22 @@ const HeroSection = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left content */}
           <div className="text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-orange-light text-brand-orange font-medium text-sm mb-6 animate-fade-in">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-orange-light text-brand-orange font-medium text-sm mb-6 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700">
               <Star className="w-4 h-4 fill-brand-orange" />
               <span>India's Growing Pet Care Network</span>
             </div>
             
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 animate-fade-in" style={{ animationDelay: "0.1s" }}>
+            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700" style={{ animationDelay: "0.1s" }}>
               Your Pet's Care,{" "}
               <span className="text-brand-orange">All in One Place</span>
             </h1>
             
-            <p className="text-lg md:text-xl text-gray-500 mb-8 max-w-xl mx-auto lg:mx-0 animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            <p className="text-lg md:text-xl text-gray-500 mb-8 max-w-xl mx-auto lg:mx-0 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700" style={{ animationDelay: "0.2s" }}>
               Canovet brings your entire pet care ecosystem together — bookings, 
               relationships, and growth in one seamless solution.
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in" style={{ animationDelay: "0.3s" }}>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700" style={{ animationDelay: "0.3s" }}>
               <Button size="lg" className="rounded-full bg-brand-orange hover:bg-brand-orange/90 text-white text-lg px-8 gap-2 shadow-lg shadow-brand-orange/20" asChild>
                 <Link href="/#contact">
                   Coming Soon - Join Waitlist
@@ -58,7 +58,7 @@ const HeroSection = () => {
             </div>
             
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-6 mt-12 animate-fade-in" style={{ animationDelay: "0.4s" }}>
+            <div className="grid grid-cols-3 gap-6 mt-12 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700" style={{ animationDelay: "0.4s" }}>
               <div className="text-center lg:text-left">
                 <div className="font-heading text-2xl md:text-3xl font-bold text-brand-orange">500+</div>
                 <div className="text-sm text-gray-500">Pet Partners</div>
@@ -75,7 +75,7 @@ const HeroSection = () => {
           </div>
           
           {/* Right content - Phone mockup */}
-          <div className="relative flex justify-center lg:justify-end animate-scale-in" style={{ animationDelay: "0.2s" }}>
+          <div className="relative flex justify-center lg:justify-end md:animate-in md:zoom-in md:duration-700" style={{ animationDelay: "0.2s" }}>
             <div className="relative">
               {/* Phone frame */}
               <div className="w-72 md:w-80 h-[580px] md:h-[640px] bg-gray-900 rounded-[3rem] p-3 shadow-2xl">

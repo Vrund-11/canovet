@@ -1,11 +1,14 @@
+import dynamic from "next/dynamic";
 import HeroSection from "@/components/sections/HeroSection";
-import AboutSection from "@/components/sections/AboutSection";
-import PetParentsSection from "@/components/sections/PetParentsSection";
-import PartnersSection from "@/components/sections/PartnersSection";
-import HowItWorksSection from "@/components/sections/HowItWorksSection";
-import PartnerFormSection from "@/components/sections/PartnerFormSection";
-import ContactSection from "@/components/sections/ContactSection";
-import FAQSection from "@/components/sections/FAQSection";
+
+// Dynamically import below-the-fold sections
+const AboutSection = dynamic(() => import("@/components/sections/AboutSection"));
+const PetParentsSection = dynamic(() => import("@/components/sections/PetParentsSection"));
+const PartnersSection = dynamic(() => import("@/components/sections/PartnersSection"));
+const HowItWorksSection = dynamic(() => import("@/components/sections/HowItWorksSection"));
+const PartnerFormSection = dynamic(() => import("@/components/sections/PartnerFormSection"));
+const ContactSection = dynamic(() => import("@/components/sections/ContactSection"));
+const FAQSection = dynamic(() => import("@/components/sections/FAQSection"));
 
 export default function Home() {
   return (

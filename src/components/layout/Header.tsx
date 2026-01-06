@@ -97,7 +97,7 @@ const Header = () => {
               <Link href="/#contact" onClick={() => setIsOpen(false)}>Contact Us</Link>
             </Button>
             <Button asChild className="w-full rounded-full bg-brand-orange hover:bg-brand-orange/90 text-white">
-              <Link href="/#partner" onClick={() => setIsOpen(false)}>Partner With Us</Link>
+              <Link href="/#partner-form" onClick={() => setIsOpen(false)}>Partner With Us</Link>
             </Button>
           </div>
         </div>

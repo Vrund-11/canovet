@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
-import { Inter, Poppins, Quicksand } from "next/font/google";
+import { Poppins, Quicksand } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ToasterProvider } from "@/components/providers/ToasterProvider";
 
-const inter = Inter({ subsets: ["latin"] });
 const poppins = Poppins({ 
   subsets: ["latin"], 
   weight: ["400", "500", "600", "700", "800"],
   variable: "--font-poppins",
+  display: "swap",
 });
 const quicksand = Quicksand({ 
   subsets: ["latin"], 
   weight: ["400", "500", "600", "700"],
   variable: "--font-quicksand",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -32,7 +33,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} ${poppins.variable} ${quicksand.variable}`}>
+      <body className={`${poppins.variable} ${quicksand.variable}`}>
         <Header />
         {children}
         <Footer />
