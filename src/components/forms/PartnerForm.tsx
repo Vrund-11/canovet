@@ -103,10 +103,10 @@ export default function PartnerForm() {
           
           <div className="grid md:grid-cols-2 gap-5">
             <div className="space-y-2">
-              <label htmlFor="contactNumber" className="text-sm font-medium text-gray-700">Mobile Number</label>
+              <label htmlFor="phone" className="text-sm font-medium text-gray-700">Mobile Number</label>
               <Input 
-                id="contactNumber" 
-                name="contactNumber" 
+                id="phone" 
+                name="phone" 
                 placeholder="+91 98765 43210" 
                 required 
                 className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
@@ -128,7 +128,7 @@ export default function PartnerForm() {
           <div className="space-y-2">
             <label htmlFor="businessType" className="text-sm font-medium text-gray-700">Business Type</label>
             <Select name="businessType" required>
-              <SelectTrigger className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20">
+              <SelectTrigger className="h-12 rounded-xl border-gray-200 bg-white focus:border-brand-orange focus:ring-brand-orange/20">
                 <SelectValue placeholder="Select your business category" />
               </SelectTrigger>
               <SelectContent>
