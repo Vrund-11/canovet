@@ -29,11 +29,11 @@ const HeroSection = () => {
           <div className="text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-orange-light text-brand-orange font-medium text-sm mb-6 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700">
               <Star className="w-4 h-4 fill-brand-orange" />
-              <span>India's Growing Pet Care Network</span>
+              <span>India&apos;s Growing Pet Care Network</span>
             </div>
             
             <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700" style={{ animationDelay: "0.1s" }}>
-              Your Pet's Care,{" "}
+              Your Pet&apos;s Care,{" "}
               <span className="text-brand-orange">All in One Place</span>
             </h1>
             

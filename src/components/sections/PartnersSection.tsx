@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, TrendingUp, Users, Wallet, Calendar, BarChart, Award } from "lucide-react";
+import { TrendingUp, Users, Wallet, Calendar, BarChart, Award } from "lucide-react";
 import Link from "next/link";
 
 const benefits = [
@@ -57,13 +57,13 @@ const PartnersSection = () => {
           </h2>
           
           <p className="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto">
-            Join India's fastest-growing pet care network. Whether you're a vet, groomer, 
+            Join India&apos;s fastest-growing pet care network. Whether you&apos;re a vet, groomer, 
             or pet shop — we help you reach more customers.
           </p>
         </div>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-          {benefits.map((benefit, index) => (
+          {benefits.map((benefit) => (
             <div
               key={benefit.title}
               className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover:shadow-md transition-all group"

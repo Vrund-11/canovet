@@ -16,7 +16,7 @@ const AboutSection = () => {
           </h2>
           
           <p className="text-lg md:text-xl text-gray-500 mb-16 max-w-3xl mx-auto">
-            We're on a mission to revolutionize pet care in India. Canovet connects loving 
+            We&apos;re on a mission to revolutionize pet care in India. Canovet connects loving 
             pet parents with trusted veterinarians, groomers, and pet care professionals — 
             making quality care accessible, transparent, and stress-free.
           </p>

@@ -38,7 +38,7 @@ const HowItWorksSection = () => {
           </h2>
           
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            We've made it incredibly simple to manage your pet's health and lifestyle needs in just three steps.
+            We&apos;ve made it incredibly simple to manage your pet&apos;s health and lifestyle needs in just three steps.
           </p>
         </div>
         
@@ -46,7 +46,7 @@ const HowItWorksSection = () => {
           {/* Connector Line (Desktop) */}
           <div className="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-gray-100 -z-10" />
 
-          {steps.map((step, index) => (
+          {steps.map((step) => (
             <div key={step.number} className="relative bg-white p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow text-center group">
               <div className={`w-24 h-24 mx-auto rounded-full ${step.color} flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
                 <step.icon className="w-10 h-10 text-white" />

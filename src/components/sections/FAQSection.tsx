@@ -56,7 +56,7 @@ const FAQSection = () => {
           </h2>
           
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
-            Got questions? We've got answers. If you can't find what you're looking 
+            Got questions? We&apos;ve got answers. If you can&apos;t find what you&apos;re looking 
             for, feel free to contact us.
           </p>
         </div>

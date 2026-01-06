@@ -14,10 +14,11 @@ const Header = () => {
   const isMobile = useIsMobile();
 
   useEffect(() => {
-    if (!isMobile && isOpen) {
-      setIsOpen(false);
+    if (!isMobile) {
+      const timer = setTimeout(() => setIsOpen(false), 0);
+      return () => clearTimeout(timer);
     }
-  }, [isMobile, isOpen]);
+  }, [isMobile]);
 
   useEffect(() => {
     const handleHashChange = () => setActiveHash(window.location.hash);

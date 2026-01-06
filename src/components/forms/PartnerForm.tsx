@@ -54,7 +54,7 @@ export default function PartnerForm() {
           Application Received!
         </h2>
         <p className="text-lg text-gray-600 mb-8">
-          Thank you for your interest in partnering with Canovet. We've received your details and our partnership team will contact you within 24-48 hours.
+          Thank you for your interest in partnering with Canovet. We&apos;ve received your details and our partnership team will contact you within 24-48 hours.
         </p>
         <Button
           variant="outline"

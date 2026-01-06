@@ -52,7 +52,7 @@ const Footer = () => {
             </Link>
             <p className="text-gray-400 mb-6 max-w-xs">
               Connecting pet parents with trusted pet care professionals across India. 
-              Your pet's care, all in one place.
+              Your pet&apos;s care, all in one place.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => (
