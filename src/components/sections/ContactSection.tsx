@@ -32,8 +32,8 @@ const ContactSection = () => {
                 <div>
                   <h3 className="font-heading font-bold text-brand-dark mb-1">Email Us</h3>
                   <p className="text-gray-500 text-sm">For general inquiries</p>
-                  <a href="mailto:hello@canovet.in" className="text-brand-blue font-medium hover:underline">
-                    hello@canovet.in
+                  <a href="mailto:canovet.business@gmail.com" className="text-brand-blue font-medium hover:underline">
+                    canovet.business@gmail.com
                   </a>
                 </div>
               </div>
@@ -47,8 +47,8 @@ const ContactSection = () => {
                 <div>
                   <h3 className="font-heading font-bold text-brand-dark mb-1">Call Us</h3>
                   <p className="text-gray-500 text-sm">Mon-Sat, 9am-6pm IST</p>
-                  <a href="tel:+919876543210" className="text-brand-blue font-medium hover:underline">
-                    +91 98765 43210
+                  <a href="tel:+917008410996" className="text-brand-blue font-medium hover:underline">
+                    +91 70084 10996
                   </a>
                 </div>
               </div>
@@ -62,7 +62,7 @@ const ContactSection = () => {
                 <div>
                   <h3 className="font-heading font-bold text-brand-dark mb-1">Location</h3>
                   <p className="text-gray-500 text-sm">
-                    Bangalore, Karnataka<br />
+                    Ahmedabad, Gujarat<br />
                     India
                   </p>
                 </div>

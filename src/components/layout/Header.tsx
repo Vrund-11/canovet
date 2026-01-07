@@ -41,7 +41,7 @@ const Header = () => {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-8">
-          <NavLink href="/#about">About</NavLink>
+          <NavLink href="/#about">About Us</NavLink>
           <NavLink href="/#pet-parents">Pet Parents</NavLink>
           <NavLink href="/#partners">Partners</NavLink>
           <NavLink href="/#how-it-works">How It Works</NavLink>
@@ -88,7 +88,7 @@ const Header = () => {
       {/* Mobile Navigation */}
       {isOpen && (
         <div className="md:hidden absolute top-20 left-0 right-0 bg-white border-b border-gray-100 p-4 flex flex-col gap-4 shadow-lg animate-in slide-in-from-top-5">
-          <NavLink href="/#about" onClick={() => setIsOpen(false)}>About</NavLink>
+          <NavLink href="/#about" onClick={() => setIsOpen(false)}>About Us</NavLink>
           <NavLink href="/#pet-parents" onClick={() => setIsOpen(false)}>Pet Parents</NavLink>
           <NavLink href="/#partners" onClick={() => setIsOpen(false)}>Partners</NavLink>
           <NavLink href="/#how-it-works" onClick={() => setIsOpen(false)}>How It Works</NavLink>

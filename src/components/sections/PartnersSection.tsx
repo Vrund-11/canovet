@@ -68,13 +68,10 @@ const PartnersSection = () => {
               key={benefit.title}
               className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 hover:shadow-md transition-all group"
             >
-              <div className="flex justify-between items-start mb-6">
+              <div className="mb-6">
                 <div className="w-14 h-14 rounded-xl bg-brand-blue flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg shadow-brand-blue/20">
                   <benefit.icon className="w-7 h-7 text-white" />
                 </div>
-                <span className="inline-block px-3 py-1 rounded-full bg-green-50 text-green-600 text-xs font-bold">
-                  {benefit.badge}
-                </span>
               </div>
               
               <h3 className="font-heading text-xl font-bold text-gray-900 mb-3">

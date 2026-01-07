@@ -57,21 +57,7 @@ const HeroSection = () => {
               </Button>
             </div>
             
-            {/* Stats */}
-            <div className="grid grid-cols-3 gap-6 mt-12 md:animate-in md:fade-in md:slide-in-from-bottom-4 md:duration-700" style={{ animationDelay: "0.4s" }}>
-              <div className="text-center lg:text-left">
-                <div className="font-heading text-2xl md:text-3xl font-bold text-brand-orange">500+</div>
-                <div className="text-sm text-gray-500">Pet Partners</div>
-              </div>
-              <div className="text-center lg:text-left">
-                <div className="font-heading text-2xl md:text-3xl font-bold text-brand-blue">10K+</div>
-                <div className="text-sm text-gray-500">Happy Pets</div>
-              </div>
-              <div className="text-center lg:text-left">
-                <div className="font-heading text-2xl md:text-3xl font-bold text-brand-orange">20+</div>
-                <div className="text-sm text-gray-500">Cities</div>
-              </div>
-            </div>
+
           </div>
           
           {/* Right content - Phone mockup */}
