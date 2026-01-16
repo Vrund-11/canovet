@@ -4,7 +4,7 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ToasterProvider } from "@/components/providers/ToasterProvider";
-
+import { SpeedInsights } from "@vercel/speed-insights/next" 
 const poppins = Poppins({ 
   subsets: ["latin"], 
   weight: ["400", "500", "600", "700", "800"],
@@ -36,6 +36,7 @@ export default function RootLayout({
       <body className={`${poppins.variable} ${quicksand.variable}`}>
         <Header />
         {children}
+        <SpeedInsights />
         <Footer />
         <ToasterProvider />
       </body>
