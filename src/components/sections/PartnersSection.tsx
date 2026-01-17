@@ -53,12 +53,11 @@ const PartnersSection = () => {
           
           <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
             Grow Your Pet Care{" "}
-            <span className="text-brand-blue">Business</span>
+            <span className="text-brand-blue">Business with Canovet</span>
           </h2>
           
           <p className="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto">
-            Join India&apos;s fastest-growing pet care network. Whether you&apos;re a vet, groomer, 
-            or pet shop — we help you reach more customers.
+            Canovet empowers local vets & groomers with technology, customers, and operational support.
           </p>
         </div>
         

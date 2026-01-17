@@ -24,14 +24,6 @@ const faqs = [
     answer: "Simply fill out our partner registration form above with your business details. Our team will review your application and contact you within 24-48 hours to discuss the onboarding process. We verify all partners to ensure quality service for pet parents.",
   },
   {
-    question: "What types of businesses can partner with Canovet?",
-    answer: "We welcome veterinary clinics, pet grooming salons, pet shops and stores, dog walkers, pet boarding facilities, pet trainers, and other pet care service providers. If you offer any service that helps pets live healthier, happier lives, we'd love to have you on board!",
-  },
-  {
-    question: "How does Canovet verify its partners?",
-    answer: "All partners go through a verification process that includes document verification, license checks (for vets), and quality assessments. We also continuously monitor reviews and ratings to ensure high service standards.",
-  },
-  {
     question: "Can I manage my pet's health records on Canovet?",
     answer: "Yes! Canovet provides a digital pet health record feature where you can store vaccination records, prescriptions, medical history, and important dates. You'll also receive smart reminders for upcoming vaccinations and checkups.",
   },

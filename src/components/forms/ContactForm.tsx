@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
-import { Send, CheckCircle } from "lucide-react";
+import { Send, CheckCircle, Loader2 } from "lucide-react";
 
 export default function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -57,57 +57,57 @@ export default function ContactForm() {
       <form action={handleSubmit} className="space-y-4">
         <div className="grid md:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <label htmlFor="name" className="text-sm font-medium text-gray-700">Full Name</label>
+            <label htmlFor="name" className="text-sm font-bold text-gray-700">Full Name</label>
             <Input 
               id="name" 
               name="name" 
               placeholder="John Doe" 
               required 
-              className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+              className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
             />
           </div>
           <div className="space-y-2">
-            <label htmlFor="email" className="text-sm font-medium text-gray-700">Email Address</label>
+            <label htmlFor="email" className="text-sm font-bold text-gray-700">Email Address</label>
             <Input 
               id="email" 
               name="email" 
               type="email" 
               placeholder="john@example.com" 
               required 
-              className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+              className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
             />
           </div>
         </div>
         
         <div className="space-y-2">
-          <label htmlFor="phone" className="text-sm font-medium text-gray-700">Phone Number</label>
+          <label htmlFor="phone" className="text-sm font-bold text-gray-700">Phone Number</label>
           <Input 
             id="phone" 
             name="phone" 
             placeholder="+91 98765 43210" 
             required 
-            className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+            className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
           />
         </div>
         
         <div className="space-y-2">
-          <label htmlFor="subject" className="text-sm font-medium text-gray-700">Subject</label>
+          <label htmlFor="subject" className="text-sm font-bold text-gray-700">Subject</label>
           <Input 
             id="subject" 
             name="subject" 
             placeholder="How can we help?" 
             required 
-            className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+            className="rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
           />
         </div>
         
         <div className="space-y-2">
-          <label htmlFor="message" className="text-sm font-medium text-gray-700">Message</label>
+          <label htmlFor="message" className="text-sm font-bold text-gray-700">Message</label>
           <Textarea 
             id="message" 
             name="message" 
             placeholder="Tell us more about your inquiry..." 
-            className="min-h-[120px] rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+            className="min-h-[120px] rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
             required
           />
         </div>
@@ -117,8 +117,17 @@ export default function ContactForm() {
           className="w-full h-12 rounded-xl bg-brand-orange hover:bg-brand-orange/90 text-white text-lg font-medium shadow-lg shadow-brand-orange/20 mt-4"
           disabled={isSubmitting}
         >
-          {isSubmitting ? "Sending..." : "Send Message"}
-          {!isSubmitting && <Send className="w-5 h-5 ml-2" />}
+          {isSubmitting ? (
+            <>
+              <Loader2 className="w-5 h-5 mr-2 animate-spin" />
+              Sending...
+            </>
+          ) : (
+             <>
+              Send Message
+              <Send className="w-5 h-5 ml-2" />
+            </>
+          )}
         </Button>
       </form>
     </div>

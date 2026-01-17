@@ -32,7 +32,12 @@ const ContactSection = () => {
                 <div>
                   <h3 className="font-heading font-bold text-brand-dark mb-1">Email Us</h3>
                   <p className="text-gray-500 text-sm">For general inquiries</p>
-                  <a href="mailto:canovet.business@gmail.com" className="text-brand-blue font-medium hover:underline">
+                  <a 
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=canovet.business@gmail.com" 
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-brand-blue font-medium hover:underline"
+                  >
                     canovet.business@gmail.com
                   </a>
                 </div>

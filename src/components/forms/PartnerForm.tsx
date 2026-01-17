@@ -13,7 +13,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { toast } from "sonner";
-import { CheckCircle, ArrowRight } from "lucide-react";
+import { CheckCircle, ArrowRight, Loader2 } from "lucide-react";
 
 const businessTypes = [
   "Veterinary Clinic",
@@ -80,53 +80,53 @@ export default function PartnerForm() {
         <form action={handleSubmit} className="space-y-5">
           <div className="grid md:grid-cols-2 gap-5">
             <div className="space-y-2">
-              <label htmlFor="businessName" className="text-sm font-medium text-gray-700">Business Name</label>
+              <label htmlFor="businessName" className="text-sm font-bold text-gray-700">Business Name</label>
               <Input 
                 id="businessName" 
                 name="businessName" 
                 placeholder="Pet Care Clinic" 
                 required 
-                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
               />
             </div>
             <div className="space-y-2">
-              <label htmlFor="ownerName" className="text-sm font-medium text-gray-700">Owner Name</label>
+              <label htmlFor="ownerName" className="text-sm font-bold text-gray-700">Owner Name</label>
               <Input 
                 id="ownerName" 
                 name="ownerName" 
                 placeholder="Dr. Rajesh Kumar" 
                 required 
-                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
               />
             </div>
           </div>
           
           <div className="grid md:grid-cols-2 gap-5">
             <div className="space-y-2">
-              <label htmlFor="phone" className="text-sm font-medium text-gray-700">Mobile Number</label>
+              <label htmlFor="phone" className="text-sm font-bold text-gray-700">Mobile Number</label>
               <Input 
                 id="phone" 
                 name="phone" 
                 placeholder="+91 98765 43210" 
                 required 
-                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
               />
             </div>
             <div className="space-y-2">
-              <label htmlFor="email" className="text-sm font-medium text-gray-700">Email Address</label>
+              <label htmlFor="email" className="text-sm font-bold text-gray-700">Email Address</label>
               <Input 
                 id="email" 
                 name="email" 
                 type="email" 
                 placeholder="contact@business.com" 
                 required 
-                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+                className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
               />
             </div>
           </div>
           
           <div className="space-y-2">
-            <label htmlFor="businessType" className="text-sm font-medium text-gray-700">Business Type</label>
+            <label htmlFor="businessType" className="text-sm font-bold text-gray-700">Business Type</label>
             <Select name="businessType" required>
               <SelectTrigger className="h-12 rounded-xl border-gray-200 bg-white focus:border-brand-orange focus:ring-brand-orange/20">
                 <SelectValue placeholder="Select your business category" />
@@ -142,23 +142,23 @@ export default function PartnerForm() {
           </div>
           
           <div className="space-y-2">
-            <label htmlFor="city" className="text-sm font-medium text-gray-700">City / Location</label>
+            <label htmlFor="city" className="text-sm font-bold text-gray-700">City / Location</label>
             <Input 
               id="city" 
               name="city" 
               placeholder="e.g. Indiranagar, Bangalore" 
               required 
-              className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+              className="h-12 rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
             />
           </div>
           
           <div className="space-y-2">
-            <label htmlFor="message" className="text-sm font-medium text-gray-700">Additional Details (Optional)</label>
+            <label htmlFor="message" className="text-sm font-bold text-gray-700">Additional Details (Optional)</label>
             <Textarea 
               id="message" 
               name="message" 
               placeholder="Tell us about your services..." 
-              className="min-h-[100px] rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20"
+              className="min-h-[100px] rounded-xl border-gray-200 focus:border-brand-orange focus:ring-brand-orange/20 placeholder:text-gray-400"
             />
           </div>
           
@@ -167,8 +167,17 @@ export default function PartnerForm() {
             className="w-full h-14 rounded-full bg-brand-dark hover:bg-gray-800 text-white text-lg font-medium shadow-xl mt-4"
             disabled={isSubmitting}
           >
-            {isSubmitting ? "Submitting Application..." : "Partner With Us"}
-            {!isSubmitting && <ArrowRight className="w-5 h-5 ml-2" />}
+            {isSubmitting ? (
+              <>
+                <Loader2 className="w-5 h-5 mr-2 animate-spin" />
+                Submitting Application...
+              </>
+            ) : (
+              <>
+                Partner With Us
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </>
+            )}
           </Button>
           
           <p className="text-xs text-center text-gray-400 mt-4">
